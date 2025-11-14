@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions - Mehran University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admissions.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="admissions.js" defer></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Mehran University</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="departments.html">Departments</a></li>
+      <li><a href="admissions.html" class="active">Admissions</a></li>
+    </ul>
+  </nav>
+
+  <div class="content-wrapper">
+    <section class="admissions-form-section">
+      <div class="form-container">
+  <h2>Admissions Form</h2>
+  
+  <form id="admissionForm">
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+    <label for="program">Select Program</label>
+    <select id="program" name="program" required>
+      <option value="">--Select Program--</option>
+      <option value="Undergraduate">Undergraduate</option>
+      <option value="Graduate">Graduate</option>
+      <option value="PhD">PhD</option>
+    </select>
+
+    <label for="department">Select Department</label>
+    <select id="department" name="department" required>
+      <option value="">--Select Department--</option>
+      <option value="Architecture">Architecture</option>
+      <option value="Basic Sciences & Related Studies">Basic Sciences & Related Studies</option>
+      <option value="Bio-Medical Engineering">Bio-Medical Engineering</option>
+      <option value="Chemical Engineering">Chemical Engineering</option>
+      <option value="City & Regional Planning">City & Regional Planning</option>
+      <option value="Civil Engineering">Civil Engineering</option>
+      <option value="Computer Systems Engineering">Computer Systems Engineering</option>
+      <option value="Electrical Engineering">Electrical Engineering</option>
+      <option value="Electronic Engineering">Electronic Engineering</option>
+      <option value="Industrial Engineering">Industrial Engineering</option>
+      <option value="Mechanical Engineering">Mechanical Engineering</option>
+      <option value="Petroleum & Natural Gas Engineering">Petroleum & Natural Gas Engineering</option>
+    </select>
+
+    <label for="message">Additional Information</label>
+    <textarea id="message" name="message" placeholder="Enter any additional information" rows="4"></textarea>
+
+    <button type="submit" class="btn">Submit Application</button>
+  </form>
+
+  <!-- Hidden thank you message -->
+  <div id="thankYouMessage" style="display: none; margin-top: 20px; padding: 20px; background-color: #f0f0f0; border-radius: 8px;">
+    <!-- Message will be filled dynamically -->
+  </div>
+</div>
+
+    </section>
+  </div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Branding -->
+    <div class="footer-branding">
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/Mehran_University_of_Engineering_and_Technology_logo.svg/1200px-Mehran_University_of_Engineering_and_Technology_logo.svg.png" alt="Mehran University Logo" class="footer-logo">
+      <p>Mehran University of Engineering & Technology</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: info@muet.edu.pk</p>
+      <p>Phone: +92-22-2765300</p>
+      <p>Address: Jamshoro, Sindh, Pakistan</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2025 Mehran University. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+

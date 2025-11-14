@@ -1,0 +1,138 @@
+/* ===== Department Pages ===== */
+.department-page {
+  display: flex;
+  max-width: 1200px;
+  margin: 40px auto;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Sidebar */
+.department-page .dept-sidebar {
+  flex: 1 1 250px;
+}
+
+.department-page .dept-sidebar h3 {
+  margin-bottom: 15px;
+  color: #001F54;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.department-page .dept-sidebar ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.department-page .dept-sidebar ul li a {
+  text-decoration: none;
+  color: #001F54;
+  font-weight: 500;
+  display: block;
+  padding: 12px 15px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #001F54;
+  transition: 0.3s;
+  background-color: #f0f4f8;
+}
+
+.department-page .dept-sidebar ul li a:hover {
+  background-color: #1E90FF;
+  color: white;
+  border-color: #1E90FF;
+}
+
+.department-page .dept-sidebar ul li a.active {
+  background-color: #001F54;
+  color: white;
+  border-color: #001F54;
+}
+
+/* Main Content */
+.department-page .dept-content {
+  flex: 3 1 700px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.department-page .dept-content img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+
+/* ===== Department Card Images for Departments Grid ===== */
+.dept-card img.dept-thumb {
+  width: 100%;          /* Full width of card */
+  height: 200px;        /* Fixed height for uniformity */
+  object-fit: cover;    /* Maintains aspect ratio, crops excess */
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Headings & Text */
+.department-page .dept-content h1 {
+  color: #001F54;
+  margin-bottom: 20px;
+}
+
+.department-page .dept-content p {
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Buttons */
+.department-page .dept-content .btn {
+  background-color: #001F54;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.department-page .dept-content .btn:hover {
+  background-color: #1E90FF;
+}
+
+/* Responsive */
+@media(max-width: 992px) {
+  .department-page {
+    flex-direction: column;
+  }
+
+  .department-page .dept-sidebar,
+  .department-page .dept-content {
+    flex: 1 1 100%;
+  }
+
+  .department-page .dept-content img,
+  .dept-card img.dept-thumb {
+    max-width: 100%;
+    height: 180px; /* Slightly smaller on mobile */
+  }
+}
+
+/* grey box */
+
+.dept-container {
+  background: platinum;          /* light grey box */
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px auto;
+  width: 90%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+

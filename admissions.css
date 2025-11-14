@@ -1,0 +1,57 @@
+/* Make body take full height and use flex column */
+body, html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content wrapper grows to push footer down */
+.content-wrapper {
+  flex: 1;
+}
+
+/* Form styles */
+.admissions-form-section {
+  padding: 50px 20px;
+  background-color: #f5f5f5;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Thank you message */
+.thankyou-message {
+  text-align: center;
+  padding: 30px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 8px;
+  color: #155724;
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  background: #001F54;
+  color: #fff;
+  padding: 20px 10px 10px 10px;
+  text-align: center;
+}
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.footer-bottom {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
